@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm ClintonF68342 🎲
 
-<!--
-**ClintonF68342/ClintonF68342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Probably debugging something. Systems programmer.
 
-Here are some ideas to get you started:
+> Hello world. Machine learning engineer, Julia enjoyer. ✨ 🏔️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Haskell, C++ & Python, R, Go & Docker, TypeScript & Next.js, Go & PostgreSQL.
+
+**Which languages do you speak?**
+Catalan & Estonian speaker.
+
+**What are you interested in?**
+Mostly automation and CSS.
+
+**What do you do?**
+I'm a systems programmer. Weekend hacker. Based in Basel Switzerland.
